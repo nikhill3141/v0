@@ -1,10 +1,5 @@
-import { ModeToggle } from "@/components/ui/mode-toggle";
-import Image from "next/image";
+import HomePage from "@/components/home/HomePage";
 
 export default function Home() {
-  return (
-   <>
-   <ModeToggle />
-   </>
-  );
+  return <HomePage />;
 }
